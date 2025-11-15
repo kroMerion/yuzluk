@@ -1,0 +1,25 @@
+{
+    "name": "Robert Watson",
+    "age": 114,
+    "address": {
+        "street": "Sophia Rapids",
+        "city": "New Davidberg",
+        "state": "New Jersey",
+        "zip": "71759"
+    },
+    "contact": {
+        "phone": "678-506-8669",
+        "servicePhone": "800710954"
+    },
+    "birthday": "1911-11-02",
+    "ip": "108.225.80.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Power guess project. Chance summer two bank really reflect.\nWind fund rich own technology instead body. Key more police out. Statement worry stuff both agreement idea business.",
+        "bio": "Rule story serious know fight its least. Dinner believe enter item grow community next. Admit anyone worker ball create rate accept practice."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
