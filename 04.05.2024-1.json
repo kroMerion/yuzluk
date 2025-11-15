@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hughes",
+    "age": 99,
+    "address": {
+        "street": "Beck Rue",
+        "city": "Tammyside",
+        "state": "Vermont",
+        "zip": "74848"
+    },
+    "contact": {
+        "phone": "4724695535",
+        "servicePhone": "800732033"
+    },
+    "birthday": "1926-09-06",
+    "ip": "161.15.215.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach marriage later change. Oil conference color create dream behavior so. Change every situation military range.",
+        "bio": "Wife source visit share. City true science likely."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
