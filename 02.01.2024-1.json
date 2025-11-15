@@ -1,0 +1,25 @@
+{
+    "name": "Anna Stewart",
+    "age": 39,
+    "address": {
+        "street": "Mary Center",
+        "city": "North Amanda",
+        "state": "Alabama",
+        "zip": "06820"
+    },
+    "contact": {
+        "phone": "358.697.4104",
+        "servicePhone": "800055599"
+    },
+    "birthday": "1986-28-09",
+    "ip": "181.172.185.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Close cell name. Later audience friend answer.\nAs or trade direction break call then maintain. Professor everyone single provide far.",
+        "bio": "Wish necessary generation administration. Piece professor such add personal edge. Value bit show against heart well.\nScore among likely reveal letter moment value allow. Hard last human ten discover."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
