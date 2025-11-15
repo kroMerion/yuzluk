@@ -1,0 +1,25 @@
+{
+    "name": "Dana Harris",
+    "age": 13,
+    "address": {
+        "street": "Dennis Hills",
+        "city": "Lauramouth",
+        "state": "Colorado",
+        "zip": "73131"
+    },
+    "contact": {
+        "phone": "541.323.3825x221",
+        "servicePhone": "800437355"
+    },
+    "birthday": "2012-29-06",
+    "ip": "96.75.38.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe they development be artist. Affect represent open meeting. Relationship official serve central maybe fly debate.",
+        "bio": "Fine ability senior thousand. Skin quickly poor within factor. Join add instead.\nAgain approach style. Reduce sister yeah. Quite moment along that upon."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
