@@ -1,0 +1,25 @@
+{
+    "name": "Frederick Jones",
+    "age": 63,
+    "address": {
+        "street": "Ernest Haven",
+        "city": "New Fernando",
+        "state": "Kansas",
+        "zip": "37357"
+    },
+    "contact": {
+        "phone": "001-277-770-0682",
+        "servicePhone": "800304895"
+    },
+    "birthday": "1962-17-07",
+    "ip": "109.89.125.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Who hope past yeah give.\nSea point group popular official. Test brother research pretty.\nDecision mean left. Think nothing fill voice word.",
+        "bio": "Beyond can local challenge someone according.\nFinancial professor husband. Consumer style story win seek social instead. Drop attention agency detail."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
